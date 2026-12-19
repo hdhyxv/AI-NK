@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0A172A" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <title>NK AI</title>
+    <meta name="application-name" content="NK AI" />
+    <meta name="apple-mobile-web-app-title" content="NK AI" />
+    <meta name="description" content="NK AI — Ultra-smooth multimodal AI workspace built by Naveen Kumar with built-in NK intelligence and infinite fluid animations." />
+    <meta property="og:site_name" content="NK AI" />
+    <meta property="og:title" content="NK AI" />
+    <meta property="og:description" content="NK AI — Ultra-smooth multimodal AI workspace built by Naveen Kumar with built-in NK intelligence and infinite fluid animations." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="NK AI" />
+    <meta name="twitter:description" content="NK AI — Ultra-smooth multimodal AI workspace built by Naveen Kumar with built-in NK intelligence and infinite fluid animations." />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%23050A18'/%3E%3Cg stroke='%2360A5FA' stroke-width='6.4' stroke-linecap='round' stroke-linejoin='round' fill='none'%3E%3Cpath d='M40.47 44.5L69.05 28A9.53 9.53 0 0 0 59.53 11.5L40.47 22.5' transform='rotate(0 50 50)'/%3E%3Cpath d='M40.47 44.5L69.05 28A9.53 9.53 0 0 0 59.53 11.5L40.47 22.5' transform='rotate(60 50 50)'/%3E%3Cpath d='M40.47 44.5L69.05 28A9.53 9.53 0 0 0 59.53 11.5L40.47 22.5' transform='rotate(120 50 50)'/%3E%3Cpath d='M40.47 44.5L69.05 28A9.53 9.53 0 0 0 59.53 11.5L40.47 22.5' transform='rotate(180 50 50)'/%3E%3Cpath d='M40.47 44.5L69.05 28A9.53 9.53 0 0 0 59.53 11.5L40.47 22.5' transform='rotate(240 50 50)'/%3E%3Cpath d='M40.47 44.5L69.05 28A9.53 9.53 0 0 0 59.53 11.5L40.47 22.5' transform='rotate(300 50 50)'/%3E%3C/g%3E%3Cpath d='M50 32C51.5 42.5 57.5 48.5 68 50C57.5 51.5 51.5 57.5 50 68C48.5 57.5 42.5 51.5 32 50C42.5 48.5 48.5 42.5 50 32Z' fill='%23E0E7FF'/%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:ital,wght@0,500;0,600;0,700;1,600;1,700&display=swap" rel="stylesheet" />
+    <script>
+      try {
+        var t = localStorage.getItem("nk_theme");
+        if (t === "night" || t === "day" || t === "classic") {
+          document.documentElement.setAttribute("data-theme", t);
+        }
+        var an = localStorage.getItem("nk_anim");
+        if (an === "full" || an === "light" || an === "off") {
+          document.documentElement.setAttribute("data-anim", an);
+        }
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

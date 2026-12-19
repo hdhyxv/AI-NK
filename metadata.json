@@ -1,0 +1,6 @@
+{
+  "name": "NK AI",
+  "description": "NK AI — Ultra-smooth multimodal AI workspace built by Naveen Kumar with built-in NK intelligence and infinite fluid animations.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
